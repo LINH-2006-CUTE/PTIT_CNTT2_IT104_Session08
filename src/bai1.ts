@@ -1,9 +1,27 @@
-type Day<T> = {
-    content:T;
-};
-
-let day: Day<string> = {content : "thu 2"};{content : "thu 3"};{content : "thu4"};{content : "thu 5"};{content : "thu 6"};{content : "thu 7";{content : "thu cn"}};
-
-for ( let day of Day ) {
-    console.log(day.content);
+enum weekDays{
+    MONDAY = "Thứ hai",
+    TUESDAY = "Thứ ba",
+    WEDNESDAY = "Thứ tư",
+    THURSDAY = "Thứ năm",
+    FRIDAY = "Thứ sáu",
+    SARTURDAY = "Thứ bảy",
+    SUNDAY = "Chủ nhật",
 }
+const daysOfWeek = Object.values(weekDays);
+daysOfWeek.forEach(day => {
+    console.log(day);
+    
+});
+
+
+
+
+
+
+
+
+
+
+
+
+

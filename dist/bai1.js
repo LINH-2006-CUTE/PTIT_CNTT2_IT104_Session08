@@ -1,29 +1,16 @@
 "use strict";
 Object.defineProperty(exports, "__esModule", { value: true });
-let day = { content: "thu 2" };
-{
-    content: "thu 3";
-}
-;
-{
-    content: "thu4";
-}
-;
-{
-    content: "thu 5";
-}
-;
-{
-    content: "thu 6";
-}
-;
-{
-    content: "thu 7";
-    {
-        content: "thu cn";
-    }
-}
-;
-for (let day of Day) {
-    console.log(day.content);
-}
+var weekDays;
+(function (weekDays) {
+    weekDays["MONDAY"] = "Th\u1EE9 hai";
+    weekDays["TUESDAY"] = "Th\u1EE9 ba";
+    weekDays["WEDNESDAY"] = "Th\u1EE9 t\u01B0";
+    weekDays["THURSDAY"] = "Th\u1EE9 n\u0103m";
+    weekDays["FRIDAY"] = "Th\u1EE9 s\u00E1u";
+    weekDays["SARTURDAY"] = "Th\u1EE9 b\u1EA3y";
+    weekDays["SUNDAY"] = "Ch\u1EE7 nh\u1EADt";
+})(weekDays || (weekDays = {}));
+const daysOfWeek = Object.values(weekDays);
+daysOfWeek.forEach(day => {
+    console.log(day);
+});
